@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f5f0" />
+    <meta name="description" content="A calm, simple focus timer for doing one thing at a time." />
+    <title>Focus Timer — Make space to focus</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Focus Timer home">
+          <span class="brand-mark" aria-hidden="true">✳</span>
+          <span>goodfocus</span>
+        </a>
+        <span class="top-note"><span class="status-dot" aria-hidden="true"></span> your little pocket of calm</span>
+      </header>
+
+      <section class="hero" aria-labelledby="page-title">
+        <div class="intro">
+          <p class="eyebrow">A MOMENT FOR WHAT MATTERS</p>
+          <h1 id="page-title">Make space<br />to <span>focus.</span></h1>
+          <p class="subhead">One thing at a time. You’ve got this.</p>
+        </div>
+
+        <div class="timer-card">
+          <div class="mode-switch" role="group" aria-label="Choose timer mode">
+            <button class="mode-button is-active" type="button" data-mode="focus" aria-pressed="true">Focus</button>
+            <button class="mode-button" type="button" data-mode="short" aria-pressed="false">Short break</button>
+            <button class="mode-button" type="button" data-mode="long" aria-pressed="false">Long break</button>
+          </div>
+
+          <div class="timer-face">
+            <svg class="progress-ring" viewBox="0 0 260 260" aria-hidden="true">
+              <circle class="ring-track" cx="130" cy="130" r="110" />
+              <circle class="ring-progress" cx="130" cy="130" r="110" />
+            </svg>
+            <div class="timer-readout">
+              <span class="timer-label" id="timer-label">TIME TO FOCUS</span>
+              <span class="time" id="time" role="timer" aria-label="25 minutes">25:00</span>
+              <span class="timer-hint" id="timer-hint">A fresh start is a good start.</span>
+            </div>
+          </div>
+
+          <div class="controls">
+            <button class="start-button" id="start-button" type="button">
+              <span id="start-icon" aria-hidden="true">▶</span>
+              <span id="start-text">Start focusing</span>
+            </button>
+            <button class="reset-button" id="reset-button" type="button" aria-label="Reset timer" title="Reset timer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 11a7.5 7.5 0 1 1 .8 4.7M4.5 5.5V11h5.5" /></svg>
+            </button>
+          </div>
+          <p class="session-note" id="session-note" aria-live="polite">Pick one thing. Give it your attention.</p>
+        </div>
+
+        <aside class="streak-card" aria-label="Focus sessions completed">
+          <span class="streak-icon" aria-hidden="true">✦</span>
+          <span class="streak-count" id="session-count">0</span>
+          <span class="streak-label">sessions<br />completed</span>
+        </aside>
+      </section>
+
+      <footer class="footer">
+        <span>Small steps count.</span>
+        <span class="footer-spark" aria-hidden="true">✳</span>
+        <span>Take a breath between them.</span>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -4,12 +4,12 @@ A calm, simple focus timer for doing one thing at a time. Choose a 25-minute foc
 
 ## Run locally
 
-Open `site/index.html` in a browser. The app has no build step or dependencies.
+Open `site/index.html` in a browser. The app has no build step or runtime dependencies.
 
 ## Deploy
 
-The site is published with GitHub Pages from the `site/` directory. Every push to `main` deploys automatically; you can also run the **Deploy to GitHub Pages** workflow manually.
+For the first deployment, open **Settings → Pages** and choose **GitHub Actions** as the build and deployment source. The workflow will then publish the `site/` directory on every push to `main`; you can also run the **Deploy to GitHub Pages** workflow manually.
 
-Once the first deployment finishes, the site is available at:
+The free GitHub Pages URL is:
 
 https://akshaykumar8740.github.io/focus-timer/
